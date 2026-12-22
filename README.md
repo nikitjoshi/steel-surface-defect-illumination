@@ -1,7 +1,7 @@
 # Steel Surface Defect Recognition Under Uneven Illumination
 
 **Group 29, Pattern Recognition** (University of Europe for Applied Sciences, Potsdam).
-Team: Nikit Joshi (team lead) and Diksha Bohra. Phase 2: proposal, code development and technical implementation.
+Team: Nikit Joshi (team lead) and Diksha Bohra. 
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25526706-blue)](https://doi.org/10.5281/zenodo.25526706)
 
