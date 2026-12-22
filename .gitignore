@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Dataset (not redistributed here, see data/README.md)
+data/NEU-CLS/
+data/NEU-CLS-*/
+data/raw/
+
+# Large model files: ResNet-18 checkpoints are ~45 MB each. Small custom CNN
+# checkpoints (~1.5 MB) are kept so the web app works right after cloning.
+outputs/models/resnet18*.pt
+outputs/models/mobilenet*.pt
+outputs_reduced_cpu/models/resnet18*.pt
+outputs_reduced_cpu/models/mobilenet*.pt
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

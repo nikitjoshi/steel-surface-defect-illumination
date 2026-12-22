@@ -1,0 +1,23 @@
+{
+  "title": "Steel Surface Defect Recognition Under Uneven Illumination (code, experiments and demo app)",
+  "upload_type": "software",
+  "description": "<p>Python code for a study of how simulated uneven illumination (gradient, shadow, glare) affects steel surface defect classification on the NEU-CLS dataset, and whether CLAHE or multi-scale Retinex preprocessing reduces the loss. Compares a compact custom CNN trained from scratch with an ImageNet-pretrained ResNet-18 (transfer learning). Includes data preparation, preprocessing, lighting simulation, training, evaluation, figures and a Streamlit frontend. The NEU-CLS dataset is not included; see the README for the download link.</p>",
+  "creators": [
+    {"name": "Joshi, Nikit", "affiliation": "University of Europe for Applied Sciences, Potsdam"},
+    {"name": "Bohra, Diksha", "affiliation": "University of Europe for Applied Sciences, Potsdam"}
+  ],
+  "license": "MIT",
+  "keywords": [
+    "steel surface defects", "uneven illumination", "CLAHE", "Retinex",
+    "convolutional neural network", "transfer learning", "NEU-CLS", "pattern recognition"
+  ],
+  "access_right": "open",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/YOUR-USERNAME/steel-surface-defect-illumination",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Steel Surface Defect Recognition Under Uneven Illumination"
+type: software
+version: 1.0.0
+date-released: 2026-12-22
+license: MIT
+authors:
+  - family-names: Joshi
+    given-names: Nikit
+    affiliation: "University of Europe for Applied Sciences, Potsdam"
+  - family-names: Bohra
+    given-names: Diksha
+    affiliation: "University of Europe for Applied Sciences, Potsdam"
+repository-code: "https://github.com/YOUR-USERNAME/steel-surface-defect-illumination"
+# After Zenodo creates the archive, add the DOI here:
+# doi: "10.5281/zenodo.XXXXXXX"
+keywords:
+  - steel surface defects
+  - uneven illumination
+  - CLAHE
+  - Retinex
+  - convolutional neural network
+  - transfer learning
+abstract: >-
+  Experiment on how simulated uneven lighting (gradient, shadow, glare) changes the
+  classification performance of a custom CNN and an ImageNet-pretrained ResNet-18 on the
+  NEU-CLS steel defect dataset, and whether CLAHE or multi-scale Retinex preprocessing
+  reduces the loss. Includes a Streamlit demonstration interface.
