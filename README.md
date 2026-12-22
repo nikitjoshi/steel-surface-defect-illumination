@@ -9,6 +9,7 @@ Team: Nikit Joshi (team lead) and Diksha Bohra. Phase 2: proposal, code developm
 |---|---|
 | GitHub repository | https://github.com/nikitjoshi/steel-surface-defect-illumination |
 | Zenodo DOI | https://doi.org/10.5281/zenodo.25526706 |
+| Kaggle Notebook | https://www.kaggle.com/code/nikitjoshi13/steel-surface-defect-recognition |
 
 ## What this project does
 
