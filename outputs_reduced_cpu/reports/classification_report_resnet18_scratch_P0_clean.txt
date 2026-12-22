@@ -1,0 +1,15 @@
+ResNet-18 (random init) | P0: No preprocessing | clean
+(test set, predictions of 1 seed pooled)
+
+                 precision    recall  f1-score   support
+
+        crazing      0.957     1.000     0.978        45
+      inclusion      0.967     0.644     0.773        45
+        patches      1.000     1.000     1.000        45
+ pitted_surface      0.737     0.933     0.824        45
+rolled-in_scale      0.898     0.978     0.936        45
+      scratches      1.000     0.933     0.966        45
+
+       accuracy                          0.915       270
+      macro avg      0.926     0.915     0.913       270
+   weighted avg      0.926     0.915     0.913       270

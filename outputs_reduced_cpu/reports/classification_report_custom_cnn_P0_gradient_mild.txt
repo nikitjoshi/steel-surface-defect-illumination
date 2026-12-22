@@ -1,0 +1,15 @@
+Custom CNN (from scratch) | P0: No preprocessing | gradient_mild
+(test set, predictions of 3 seeds pooled)
+
+                 precision    recall  f1-score   support
+
+        crazing      0.976     0.919     0.947       135
+      inclusion      0.878     0.956     0.915       135
+        patches      0.912     1.000     0.954       135
+ pitted_surface      0.965     0.815     0.884       135
+rolled-in_scale      0.951     1.000     0.975       135
+      scratches      0.992     0.970     0.981       135
+
+       accuracy                          0.943       810
+      macro avg      0.946     0.943     0.943       810
+   weighted avg      0.946     0.943     0.943       810

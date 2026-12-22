@@ -1,0 +1,1363 @@
+{
+  "run": "custom_cnn_P2_seed0",
+  "model": "custom_cnn",
+  "pipeline": "P2",
+  "seed": 0,
+  "train_illumination": false,
+  "img_size": 128,
+  "pipeline_params": {
+    "sigmas": [
+      10,
+      30,
+      80
+    ],
+    "n_std": 2.5
+  },
+  "info": {
+    "best_epoch": 13,
+    "best_val_loss": 0.02624570205807686,
+    "epochs_run": 18,
+    "train_seconds": 413.95514941215515,
+    "device": "cpu",
+    "parameters": {
+      "total": 389862,
+      "trainable": 389862
+    },
+    "config": {
+      "model": "custom_cnn",
+      "pipeline": "P2",
+      "seed": 0,
+      "epochs": 20,
+      "batch_size": 32,
+      "lr": null,
+      "weight_decay": 0.0001,
+      "patience": 5,
+      "img_size": 128,
+      "finetune": "all",
+      "augment": true,
+      "train_illumination": false
+    }
+  },
+  "metrics": {
+    "val": {
+      "clean": {
+        "accuracy": 0.9925925925925926,
+        "macro_precision": 0.9927536231884058,
+        "macro_recall": 0.9925925925925926,
+        "macro_f1": 0.9925491175491176,
+        "per_class": {
+          "crazing": {
+            "precision": 0.9782608695652174,
+            "recall": 1.0,
+            "f1": 0.989010989010989,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "patches": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 0.9782608695652174,
+            "recall": 1.0,
+            "f1": 0.989010989010989,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.9555555555555556,
+            "f1": 0.9772727272727273,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            45,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            45,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            45,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            45,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            45,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            1,
+            43
+          ]
+        ]
+      },
+      "gradient_mild": {
+        "accuracy": 0.9925925925925926,
+        "macro_precision": 0.9927536231884058,
+        "macro_recall": 0.9925925925925926,
+        "macro_f1": 0.9925916779849363,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 1.0,
+            "recall": 0.9777777777777777,
+            "f1": 0.9887640449438202,
+            "support": 45
+          },
+          "patches": {
+            "precision": 0.9782608695652174,
+            "recall": 1.0,
+            "f1": 0.989010989010989,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 0.9782608695652174,
+            "recall": 1.0,
+            "f1": 0.989010989010989,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.9777777777777777,
+            "f1": 0.9887640449438202,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            45,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            44,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            45,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            45,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            45,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            44
+          ]
+        ]
+      },
+      "gradient_strong": {
+        "accuracy": 0.9814814814814815,
+        "macro_precision": 0.9822564412238326,
+        "macro_recall": 0.9814814814814815,
+        "macro_f1": 0.9814686647659614,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 0.9777777777777777,
+            "recall": 0.9777777777777777,
+            "f1": 0.9777777777777777,
+            "support": 45
+          },
+          "patches": {
+            "precision": 0.9375,
+            "recall": 1.0,
+            "f1": 0.967741935483871,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 1.0,
+            "recall": 0.9333333333333333,
+            "f1": 0.9655172413793104,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 0.9782608695652174,
+            "recall": 1.0,
+            "f1": 0.989010989010989,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.9777777777777777,
+            "f1": 0.9887640449438202,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            45,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            44,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            45,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            42,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            45,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            44
+          ]
+        ]
+      },
+      "shadow_mild": {
+        "accuracy": 0.9888888888888889,
+        "macro_precision": 0.9895833333333334,
+        "macro_recall": 0.9888888888888889,
+        "macro_f1": 0.9889631179500697,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "patches": {
+            "precision": 0.9375,
+            "recall": 1.0,
+            "f1": 0.967741935483871,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 1.0,
+            "recall": 0.9777777777777777,
+            "f1": 0.9887640449438202,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.9555555555555556,
+            "f1": 0.9772727272727273,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            45,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            45,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            45,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            44,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            45,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            43
+          ]
+        ]
+      },
+      "shadow_strong": {
+        "accuracy": 0.7185185185185186,
+        "macro_precision": 0.8348734055156074,
+        "macro_recall": 0.7185185185185184,
+        "macro_f1": 0.7258094886143667,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 0.7777777777777778,
+            "f1": 0.875,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 0.8666666666666667,
+            "recall": 0.28888888888888886,
+            "f1": 0.43333333333333335,
+            "support": 45
+          },
+          "patches": {
+            "precision": 0.41284403669724773,
+            "recall": 1.0,
+            "f1": 0.5844155844155844,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 0.7297297297297297,
+            "recall": 0.6,
+            "f1": 0.6585365853658537,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 1.0,
+            "recall": 0.8666666666666667,
+            "f1": 0.9285714285714286,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.7777777777777778,
+            "f1": 0.875,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            35,
+            0,
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            13,
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            45,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            17,
+            27,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            0,
+            39,
+            0
+          ],
+          [
+            0,
+            1,
+            9,
+            0,
+            0,
+            35
+          ]
+        ]
+      },
+      "glare_mild": {
+        "accuracy": 0.9740740740740741,
+        "macro_precision": 0.9753049682227081,
+        "macro_recall": 0.9740740740740742,
+        "macro_f1": 0.9740296341433835,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 0.975609756097561,
+            "recall": 0.8888888888888888,
+            "f1": 0.9302325581395349,
+            "support": 45
+          },
+          "patches": {
+            "precision": 0.9782608695652174,
+            "recall": 1.0,
+            "f1": 0.989010989010989,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 0.8979591836734694,
+            "recall": 0.9777777777777777,
+            "f1": 0.9361702127659575,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.9777777777777777,
+            "f1": 0.9887640449438202,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            45,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            40,
+            0,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            45,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            44,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            45,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            44
+          ]
+        ]
+      },
+      "glare_strong": {
+        "accuracy": 0.7555555555555555,
+        "macro_precision": 0.860084202085004,
+        "macro_recall": 0.7555555555555555,
+        "macro_f1": 0.7734675346971173,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 0.7777777777777778,
+            "f1": 0.875,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 0.813953488372093,
+            "recall": 0.7777777777777778,
+            "f1": 0.7954545454545454,
+            "support": 45
+          },
+          "patches": {
+            "precision": 0.45,
+            "recall": 1.0,
+            "f1": 0.6206896551724138,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 0.896551724137931,
+            "recall": 0.5777777777777777,
+            "f1": 0.7027027027027027,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 1.0,
+            "recall": 0.7111111111111111,
+            "f1": 0.8311688311688312,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.6888888888888889,
+            "f1": 0.8157894736842105,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            35,
+            0,
+            7,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            35,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            45,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            18,
+            26,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            13,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            7,
+            7,
+            0,
+            0,
+            31
+          ]
+        ]
+      }
+    },
+    "test": {
+      "clean": {
+        "accuracy": 0.9851851851851852,
+        "macro_precision": 0.9857954545454546,
+        "macro_recall": 0.9851851851851853,
+        "macro_f1": 0.9852177995980099,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 0.9772727272727273,
+            "recall": 0.9555555555555556,
+            "f1": 0.9662921348314607,
+            "support": 45
+          },
+          "patches": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 0.9375,
+            "recall": 1.0,
+            "f1": 0.967741935483871,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.9555555555555556,
+            "f1": 0.9772727272727273,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            45,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            43,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            45,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            45,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            45,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            1,
+            43
+          ]
+        ]
+      },
+      "gradient_mild": {
+        "accuracy": 0.9851851851851852,
+        "macro_precision": 0.9854967342247639,
+        "macro_recall": 0.9851851851851853,
+        "macro_f1": 0.9851394534467325,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 0.9772727272727273,
+            "recall": 0.9555555555555556,
+            "f1": 0.9662921348314607,
+            "support": 45
+          },
+          "patches": {
+            "precision": 0.9782608695652174,
+            "recall": 1.0,
+            "f1": 0.989010989010989,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 0.9574468085106383,
+            "recall": 1.0,
+            "f1": 0.9782608695652174,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.9555555555555556,
+            "f1": 0.9772727272727273,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            45,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            43,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            45,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            45,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            45,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            1,
+            43
+          ]
+        ]
+      },
+      "gradient_strong": {
+        "accuracy": 0.9555555555555556,
+        "macro_precision": 0.9585671420777803,
+        "macro_recall": 0.9555555555555556,
+        "macro_f1": 0.9556136880013603,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 0.9285714285714286,
+            "recall": 0.8666666666666667,
+            "f1": 0.896551724137931,
+            "support": 45
+          },
+          "patches": {
+            "precision": 0.8653846153846154,
+            "recall": 1.0,
+            "f1": 0.9278350515463918,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 1.0,
+            "recall": 0.9333333333333333,
+            "f1": 0.9655172413793104,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 0.9574468085106383,
+            "recall": 1.0,
+            "f1": 0.9782608695652174,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.9333333333333333,
+            "f1": 0.9655172413793104,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            45,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            39,
+            5,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            45,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            42,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            45,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            1,
+            42
+          ]
+        ]
+      },
+      "shadow_mild": {
+        "accuracy": 0.9629629629629629,
+        "macro_precision": 0.9665036500142884,
+        "macro_recall": 0.9629629629629631,
+        "macro_f1": 0.9630941953793082,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 0.9761904761904762,
+            "recall": 0.9111111111111111,
+            "f1": 0.9425287356321839,
+            "support": 45
+          },
+          "patches": {
+            "precision": 0.8653846153846154,
+            "recall": 1.0,
+            "f1": 0.9278350515463918,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 1.0,
+            "recall": 0.9777777777777777,
+            "f1": 0.9887640449438202,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 0.9574468085106383,
+            "recall": 1.0,
+            "f1": 0.9782608695652174,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.8888888888888888,
+            "f1": 0.9411764705882353,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            45,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            41,
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            45,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            44,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            45,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            0,
+            2,
+            40
+          ]
+        ]
+      },
+      "shadow_strong": {
+        "accuracy": 0.6777777777777778,
+        "macro_precision": 0.810868449012999,
+        "macro_recall": 0.6777777777777777,
+        "macro_f1": 0.6890133389201601,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 0.8888888888888888,
+            "f1": 0.9411764705882353,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 0.7368421052631579,
+            "recall": 0.3111111111111111,
+            "f1": 0.4375,
+            "support": 45
+          },
+          "patches": {
+            "precision": 0.3697478991596639,
+            "recall": 0.9777777777777777,
+            "f1": 0.5365853658536586,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 0.7586206896551724,
+            "recall": 0.4888888888888889,
+            "f1": 0.5945945945945946,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 1.0,
+            "recall": 0.8666666666666667,
+            "f1": 0.9285714285714286,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.5333333333333333,
+            "f1": 0.6956521739130435,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            40,
+            0,
+            0,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            14,
+            30,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            44,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            22,
+            22,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            0,
+            39,
+            0
+          ],
+          [
+            0,
+            4,
+            17,
+            0,
+            0,
+            24
+          ]
+        ]
+      },
+      "glare_mild": {
+        "accuracy": 0.9777777777777777,
+        "macro_precision": 0.9780088115194498,
+        "macro_recall": 0.9777777777777779,
+        "macro_f1": 0.9777750637789718,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 0.9772727272727273,
+            "recall": 0.9555555555555556,
+            "f1": 0.9662921348314607,
+            "support": 45
+          },
+          "patches": {
+            "precision": 0.9574468085106383,
+            "recall": 1.0,
+            "f1": 0.9782608695652174,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 0.9333333333333333,
+            "recall": 0.9333333333333333,
+            "f1": 0.9333333333333333,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.9777777777777777,
+            "f1": 0.9887640449438202,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            45,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            43,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            45,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            42,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            45,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            44
+          ]
+        ]
+      },
+      "glare_strong": {
+        "accuracy": 0.7592592592592593,
+        "macro_precision": 0.8675736961451248,
+        "macro_recall": 0.7592592592592592,
+        "macro_f1": 0.7778025794625311,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 0.8888888888888888,
+            "f1": 0.9411764705882353,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 0.8,
+            "recall": 0.8,
+            "f1": 0.8,
+            "support": 45
+          },
+          "patches": {
+            "precision": 0.4387755102040816,
+            "recall": 0.9555555555555556,
+            "f1": 0.6013986013986014,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 0.9666666666666667,
+            "recall": 0.6444444444444445,
+            "f1": 0.7733333333333333,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 1.0,
+            "recall": 0.6444444444444445,
+            "f1": 0.7837837837837838,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.6222222222222222,
+            "f1": 0.7671232876712328,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            40,
+            0,
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            36,
+            9,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            43,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            15,
+            29,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            16,
+            0,
+            29,
+            0
+          ],
+          [
+            0,
+            7,
+            10,
+            0,
+            0,
+            28
+          ]
+        ]
+      }
+    }
+  }
+}

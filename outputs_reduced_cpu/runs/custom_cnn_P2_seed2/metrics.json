@@ -1,0 +1,1363 @@
+{
+  "run": "custom_cnn_P2_seed2",
+  "model": "custom_cnn",
+  "pipeline": "P2",
+  "seed": 2,
+  "train_illumination": false,
+  "img_size": 128,
+  "pipeline_params": {
+    "sigmas": [
+      10,
+      30,
+      80
+    ],
+    "n_std": 2.5
+  },
+  "info": {
+    "best_epoch": 18,
+    "best_val_loss": 0.00876194704324007,
+    "epochs_run": 20,
+    "train_seconds": 383.172753572464,
+    "device": "cpu",
+    "parameters": {
+      "total": 389862,
+      "trainable": 389862
+    },
+    "config": {
+      "model": "custom_cnn",
+      "pipeline": "P2",
+      "seed": 2,
+      "epochs": 20,
+      "batch_size": 32,
+      "lr": null,
+      "weight_decay": 0.0001,
+      "patience": 5,
+      "img_size": 128,
+      "finetune": "all",
+      "augment": true,
+      "train_illumination": false
+    }
+  },
+  "metrics": {
+    "val": {
+      "clean": {
+        "accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "patches": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            45,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            45,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            45,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            45,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            45,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            45
+          ]
+        ]
+      },
+      "gradient_mild": {
+        "accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "patches": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            45,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            45,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            45,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            45,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            45,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            45
+          ]
+        ]
+      },
+      "gradient_strong": {
+        "accuracy": 0.9962962962962963,
+        "macro_precision": 0.9963768115942028,
+        "macro_recall": 0.9962962962962963,
+        "macro_f1": 0.9962958389924682,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 0.9782608695652174,
+            "recall": 1.0,
+            "f1": 0.989010989010989,
+            "support": 45
+          },
+          "patches": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.9777777777777777,
+            "f1": 0.9887640449438202,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            45,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            45,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            45,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            45,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            45,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            44
+          ]
+        ]
+      },
+      "shadow_mild": {
+        "accuracy": 0.9962962962962963,
+        "macro_precision": 0.9963768115942028,
+        "macro_recall": 0.9962962962962963,
+        "macro_f1": 0.9962958389924682,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "patches": {
+            "precision": 0.9782608695652174,
+            "recall": 1.0,
+            "f1": 0.989010989010989,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.9777777777777777,
+            "f1": 0.9887640449438202,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            45,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            45,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            45,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            45,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            45,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            44
+          ]
+        ]
+      },
+      "shadow_strong": {
+        "accuracy": 0.7888888888888889,
+        "macro_precision": 0.842234262125903,
+        "macro_recall": 0.7888888888888891,
+        "macro_f1": 0.7888829657714121,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 0.7111111111111111,
+            "f1": 0.8311688311688312,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 0.5735294117647058,
+            "recall": 0.8666666666666667,
+            "f1": 0.6902654867256637,
+            "support": 45
+          },
+          "patches": {
+            "precision": 0.7543859649122807,
+            "recall": 0.9555555555555556,
+            "f1": 0.8431372549019608,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 0.7254901960784313,
+            "recall": 0.8222222222222222,
+            "f1": 0.7708333333333334,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 1.0,
+            "recall": 0.4888888888888889,
+            "f1": 0.6567164179104478,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.8888888888888888,
+            "f1": 0.9411764705882353,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            32,
+            0,
+            0,
+            13,
+            0,
+            0
+          ],
+          [
+            0,
+            39,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            43,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            5,
+            37,
+            0,
+            0
+          ],
+          [
+            0,
+            20,
+            3,
+            0,
+            22,
+            0
+          ],
+          [
+            0,
+            5,
+            0,
+            0,
+            0,
+            40
+          ]
+        ]
+      },
+      "glare_mild": {
+        "accuracy": 0.9962962962962963,
+        "macro_precision": 0.9963768115942028,
+        "macro_recall": 0.9962962962962963,
+        "macro_f1": 0.9962958389924682,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 0.9782608695652174,
+            "recall": 1.0,
+            "f1": 0.989010989010989,
+            "support": 45
+          },
+          "patches": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.9777777777777777,
+            "f1": 0.9887640449438202,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            45,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            45,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            45,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            45,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            45,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            44
+          ]
+        ]
+      },
+      "glare_strong": {
+        "accuracy": 0.8074074074074075,
+        "macro_precision": 0.8753775904460835,
+        "macro_recall": 0.8074074074074074,
+        "macro_f1": 0.8127067561630961,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 0.8666666666666667,
+            "f1": 0.9285714285714286,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 0.5753424657534246,
+            "recall": 0.9333333333333333,
+            "f1": 0.711864406779661,
+            "support": 45
+          },
+          "patches": {
+            "precision": 0.676923076923077,
+            "recall": 0.9777777777777777,
+            "f1": 0.8,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 1.0,
+            "recall": 0.7555555555555555,
+            "f1": 0.8607594936708861,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 1.0,
+            "recall": 0.5555555555555556,
+            "f1": 0.7142857142857143,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.7555555555555555,
+            "f1": 0.8607594936708861,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            39,
+            1,
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            42,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            44,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            3,
+            34,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            10,
+            0,
+            25,
+            0
+          ],
+          [
+            0,
+            11,
+            0,
+            0,
+            0,
+            34
+          ]
+        ]
+      }
+    },
+    "test": {
+      "clean": {
+        "accuracy": 0.9851851851851852,
+        "macro_precision": 0.9854967342247639,
+        "macro_recall": 0.9851851851851853,
+        "macro_f1": 0.9851394534467324,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 0.9772727272727273,
+            "recall": 0.9555555555555556,
+            "f1": 0.9662921348314607,
+            "support": 45
+          },
+          "patches": {
+            "precision": 0.9574468085106383,
+            "recall": 1.0,
+            "f1": 0.9782608695652174,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 0.9782608695652174,
+            "recall": 1.0,
+            "f1": 0.989010989010989,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.9555555555555556,
+            "f1": 0.9772727272727273,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            45,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            43,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            45,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            45,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            45,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            1,
+            43
+          ]
+        ]
+      },
+      "gradient_mild": {
+        "accuracy": 0.9962962962962963,
+        "macro_precision": 0.996376811594203,
+        "macro_recall": 0.9962962962962963,
+        "macro_f1": 0.9962958389924682,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "patches": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 0.9782608695652174,
+            "recall": 1.0,
+            "f1": 0.989010989010989,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.9777777777777777,
+            "f1": 0.9887640449438202,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            45,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            45,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            45,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            45,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            45,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            44
+          ]
+        ]
+      },
+      "gradient_strong": {
+        "accuracy": 0.9777777777777777,
+        "macro_precision": 0.9784887107273786,
+        "macro_recall": 0.9777777777777779,
+        "macro_f1": 0.9779346912834944,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 0.9148936170212766,
+            "recall": 0.9555555555555556,
+            "f1": 0.9347826086956522,
+            "support": 45
+          },
+          "patches": {
+            "precision": 1.0,
+            "recall": 0.9777777777777777,
+            "f1": 0.9887640449438202,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 0.9777777777777777,
+            "recall": 0.9777777777777777,
+            "f1": 0.9777777777777777,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 0.9782608695652174,
+            "recall": 1.0,
+            "f1": 0.989010989010989,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.9555555555555556,
+            "f1": 0.9772727272727273,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            45,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            43,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            44,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            44,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            45,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            43
+          ]
+        ]
+      },
+      "shadow_mild": {
+        "accuracy": 0.9925925925925926,
+        "macro_precision": 0.9926731078904991,
+        "macro_recall": 0.9925925925925926,
+        "macro_f1": 0.9925921352887644,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 0.9777777777777777,
+            "recall": 0.9777777777777777,
+            "f1": 0.9777777777777777,
+            "support": 45
+          },
+          "patches": {
+            "precision": 0.9782608695652174,
+            "recall": 1.0,
+            "f1": 0.989010989010989,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.9777777777777777,
+            "f1": 0.9887640449438202,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            45,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            44,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            45,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            45,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            45,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            44
+          ]
+        ]
+      },
+      "shadow_strong": {
+        "accuracy": 0.7888888888888889,
+        "macro_precision": 0.8416297181430353,
+        "macro_recall": 0.7888888888888889,
+        "macro_f1": 0.7957965812463524,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 0.7555555555555555,
+            "f1": 0.8607594936708861,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 0.5454545454545454,
+            "recall": 0.8,
+            "f1": 0.6486486486486487,
+            "support": 45
+          },
+          "patches": {
+            "precision": 0.7288135593220338,
+            "recall": 0.9555555555555556,
+            "f1": 0.8269230769230769,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 0.7755102040816326,
+            "recall": 0.8444444444444444,
+            "f1": 0.8085106382978723,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 1.0,
+            "recall": 0.6444444444444445,
+            "f1": 0.7837837837837838,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.7333333333333333,
+            "f1": 0.8461538461538461,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            34,
+            0,
+            0,
+            11,
+            0,
+            0
+          ],
+          [
+            0,
+            36,
+            9,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            43,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            5,
+            38,
+            0,
+            0
+          ],
+          [
+            0,
+            16,
+            0,
+            0,
+            29,
+            0
+          ],
+          [
+            0,
+            10,
+            2,
+            0,
+            0,
+            33
+          ]
+        ]
+      },
+      "glare_mild": {
+        "accuracy": 0.9777777777777777,
+        "macro_precision": 0.9792894935752079,
+        "macro_recall": 0.9777777777777779,
+        "macro_f1": 0.9780382128111443,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 0.8979591836734694,
+            "recall": 0.9777777777777777,
+            "f1": 0.9361702127659575,
+            "support": 45
+          },
+          "patches": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 0.9777777777777777,
+            "recall": 0.9777777777777777,
+            "f1": 0.9777777777777777,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 1.0,
+            "recall": 0.9777777777777777,
+            "f1": 0.9887640449438202,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.9333333333333333,
+            "f1": 0.9655172413793104,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            45,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            44,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            45,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            44,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            44,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            42
+          ]
+        ]
+      },
+      "glare_strong": {
+        "accuracy": 0.8148148148148148,
+        "macro_precision": 0.884052403947775,
+        "macro_recall": 0.8148148148148149,
+        "macro_f1": 0.8195018297965122,
+        "per_class": {
+          "crazing": {
+            "precision": 1.0,
+            "recall": 0.9333333333333333,
+            "f1": 0.9655172413793104,
+            "support": 45
+          },
+          "inclusion": {
+            "precision": 0.5421686746987951,
+            "recall": 1.0,
+            "f1": 0.703125,
+            "support": 45
+          },
+          "patches": {
+            "precision": 0.7884615384615384,
+            "recall": 0.9111111111111111,
+            "f1": 0.845360824742268,
+            "support": 45
+          },
+          "pitted_surface": {
+            "precision": 0.9736842105263158,
+            "recall": 0.8222222222222222,
+            "f1": 0.891566265060241,
+            "support": 45
+          },
+          "rolled-in_scale": {
+            "precision": 1.0,
+            "recall": 0.5333333333333333,
+            "f1": 0.6956521739130435,
+            "support": 45
+          },
+          "scratches": {
+            "precision": 1.0,
+            "recall": 0.6888888888888889,
+            "f1": 0.8157894736842105,
+            "support": 45
+          }
+        },
+        "confusion_matrix": [
+          [
+            42,
+            1,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            45,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            41,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            3,
+            37,
+            0,
+            0
+          ],
+          [
+            0,
+            15,
+            6,
+            0,
+            24,
+            0
+          ],
+          [
+            0,
+            14,
+            0,
+            0,
+            0,
+            31
+          ]
+        ]
+      }
+    }
+  }
+}

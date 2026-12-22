@@ -1,0 +1,15 @@
+ResNet-18 (random init) | P0: No preprocessing | glare_strong
+(test set, predictions of 1 seed pooled)
+
+                 precision    recall  f1-score   support
+
+        crazing      0.000     0.000     0.000        45
+      inclusion      0.688     0.489     0.571        45
+        patches      1.000     0.533     0.696        45
+ pitted_surface      0.233     0.978     0.376        45
+rolled-in_scale      1.000     0.133     0.235        45
+      scratches      0.947     0.400     0.562        45
+
+       accuracy                          0.422       270
+      macro avg      0.645     0.422     0.407       270
+   weighted avg      0.645     0.422     0.407       270

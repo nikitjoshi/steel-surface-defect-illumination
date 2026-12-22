@@ -1,0 +1,15 @@
+Custom CNN (from scratch) | P1: CLAHE | glare_mild
+(test set, predictions of 3 seeds pooled)
+
+                 precision    recall  f1-score   support
+
+        crazing      0.985     1.000     0.993       135
+      inclusion      0.949     0.970     0.960       135
+        patches      0.993     0.985     0.989       135
+ pitted_surface      1.000     0.941     0.969       135
+rolled-in_scale      0.993     1.000     0.996       135
+      scratches      0.978     1.000     0.989       135
+
+       accuracy                          0.983       810
+      macro avg      0.983     0.983     0.983       810
+   weighted avg      0.983     0.983     0.983       810

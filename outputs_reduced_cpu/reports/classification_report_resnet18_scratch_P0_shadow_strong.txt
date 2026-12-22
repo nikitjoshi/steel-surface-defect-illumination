@@ -1,0 +1,15 @@
+ResNet-18 (random init) | P0: No preprocessing | shadow_strong
+(test set, predictions of 1 seed pooled)
+
+                 precision    recall  f1-score   support
+
+        crazing      0.895     0.378     0.531        45
+      inclusion      0.714     0.111     0.192        45
+        patches      0.404     0.978     0.571        45
+ pitted_surface      0.500     0.667     0.571        45
+rolled-in_scale      0.000     0.000     0.000        45
+      scratches      0.373     0.622     0.467        45
+
+       accuracy                          0.459       270
+      macro avg      0.481     0.459     0.389       270
+   weighted avg      0.481     0.459     0.389       270

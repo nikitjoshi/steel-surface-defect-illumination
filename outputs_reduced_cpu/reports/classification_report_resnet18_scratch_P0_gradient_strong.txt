@@ -1,0 +1,15 @@
+ResNet-18 (random init) | P0: No preprocessing | gradient_strong
+(test set, predictions of 1 seed pooled)
+
+                 precision    recall  f1-score   support
+
+        crazing      0.905     0.844     0.874        45
+      inclusion      0.816     0.689     0.747        45
+        patches      0.917     0.978     0.946        45
+ pitted_surface      0.571     0.800     0.667        45
+rolled-in_scale      0.778     0.467     0.583        45
+      scratches      0.750     0.867     0.804        45
+
+       accuracy                          0.774       270
+      macro avg      0.789     0.774     0.770       270
+   weighted avg      0.789     0.774     0.770       270

@@ -1,0 +1,15 @@
+Custom CNN (from scratch) | P2: Retinex (MSR) | clean
+(test set, predictions of 3 seeds pooled)
+
+                 precision    recall  f1-score   support
+
+        crazing      1.000     1.000     1.000       135
+      inclusion      0.985     0.948     0.966       135
+        patches      0.964     1.000     0.982       135
+ pitted_surface      1.000     1.000     1.000       135
+rolled-in_scale      0.964     1.000     0.982       135
+      scratches      1.000     0.963     0.981       135
+
+       accuracy                          0.985       810
+      macro avg      0.986     0.985     0.985       810
+   weighted avg      0.986     0.985     0.985       810

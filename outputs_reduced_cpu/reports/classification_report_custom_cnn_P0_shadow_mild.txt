@@ -1,0 +1,15 @@
+Custom CNN (from scratch) | P0: No preprocessing | shadow_mild
+(test set, predictions of 3 seeds pooled)
+
+                 precision    recall  f1-score   support
+
+        crazing      0.969     0.926     0.947       135
+      inclusion      0.856     0.926     0.890       135
+        patches      0.912     1.000     0.954       135
+ pitted_surface      0.929     0.778     0.847       135
+rolled-in_scale      0.937     0.993     0.964       135
+      scratches      0.992     0.963     0.977       135
+
+       accuracy                          0.931       810
+      macro avg      0.933     0.931     0.930       810
+   weighted avg      0.933     0.931     0.930       810
