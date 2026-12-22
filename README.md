@@ -3,13 +3,12 @@
 **Group 29, Pattern Recognition** (University of Europe for Applied Sciences, Potsdam).
 Team: Nikit Joshi (team lead) and Diksha Bohra. Phase 2: proposal, code development and technical implementation.
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.XXXXXXX-blue)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25526706-blue)](https://doi.org/10.5281/zenodo.25526706)
 
 | Link | URL |
 |---|---|
-| GitHub repository | https://github.com/YOUR-USERNAME/steel-surface-defect-illumination |
-| Kaggle notebook | KAGGLE-NOTEBOOK-LINK |
-| Zenodo DOI | https://doi.org/10.5281/zenodo.XXXXXXX |
+| GitHub repository | https://github.com/nikitjoshi/steel-surface-defect-illumination |
+| Zenodo DOI | https://doi.org/10.5281/zenodo.25526706 |
 
 ## What this project does
 
@@ -62,7 +61,7 @@ outputs_reduced_cpu/  Results of a small CPU verification run (see below)
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/steel-surface-defect-illumination.git
+git clone https://github.com/nikitjoshi/steel-surface-defect-illumination.git
 cd steel-surface-defect-illumination
 pip install -r requirements.txt
 
@@ -91,14 +90,6 @@ A GPU is recommended for the full protocol (about 30 to 45 minutes on a Kaggle T
 runs a tiny test on CPU. Finished runs are saved in `outputs/runs/` and skipped when you run the command again.
 ResNet-18 downloads its ImageNet weights on first use, so it needs internet access.
 
-### Run on Kaggle (recommended)
-
-1. Upload `notebooks/kaggle_run_all.ipynb` to Kaggle (File > Import Notebook), set **Accelerator: GPU** and **Internet: On**.
-2. Add the input dataset **NEU surface defect database**.
-3. Replace `YOUR-USERNAME` in the first code cell and press **Run All**.
-4. Download `outputs_for_github.zip` from the Output tab and copy its content into `outputs/`.
-
-More detail, including GitHub and Zenodo steps, is in `docs/SUBMISSION_CHECKLIST.md`.
 
 ## What the scripts write
 
